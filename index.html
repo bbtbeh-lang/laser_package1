@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary SEO -->
+    <title>Anaskin Clinic | مرکز تخصصی پوست، مو و لیزر در ریچموندهیل</title>
+    <meta name="description" content="کلینیک Anaskin در ریچموندهیل، ارائه‌دهنده خدمات تخصصی لیزر موهای زائد با تکنولوژی Alex & Nd:YAG، فشیال، مزوتراپی، PRP و هایفو زیر نظر پزشک و پرستاران مجرب.">
+    <link rel="canonical" href="https://www.anaskinclinic.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="business.business">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:title" content="Anaskin Clinic | مرکز تخصصی پوست، مو و لیزر">
+    <meta property="og:description" content="خدمات تخصصی لیزر موهای زائد، فشیال، مزوتراپی و هایفو در ریچموندهیل، زیر نظر پزشک و پرستاران مجرب.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://www.anaskinclinic.com/">
+    <meta property="og:site_name" content="Anaskin Clinic">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Anaskin Clinic | مرکز تخصصی پوست، مو و لیزر">
+    <meta name="twitter:description" content="خدمات تخصصی لیزر موهای زائد، فشیال، مزوتراپی و هایفو در ریچموندهیل.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Favicon (placeholder path — replace with client asset) -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <!-- LocalBusiness Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HealthAndBeautyBusiness",
+      "name": "Anaskin Clinic",
+      "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80",
+      "telephone": "+16477167007",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "10154 Yonge Street",
+        "addressLocality": "Richmond Hill",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "url": "https://www.anaskinclinic.com/",
+      "sameAs": [
+        "https://www.instagram.com/anaskin.clinic"
+      ]
+    }
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            900: '#064e3b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-brand-600 rounded-full flex items-center justify-center text-white font-black text-xl">A</div>
+                <span class="text-xl font-extrabold text-slate-900">Anaskin <span class="text-brand-600">Clinic</span></span>
+            </div>
+
+            <nav class="hidden md:flex gap-8 font-medium text-slate-600 text-sm">
+                <a href="#about" class="hover:text-brand-600 transition">درباره ما</a>
+                <a href="#services" class="hover:text-brand-600 transition">خدمات تخصصی</a>
+                <a href="#tech" class="hover:text-brand-600 transition">تکنولوژی لیزر</a>
+                <a href="#contact" class="hover:text-brand-600 transition">تماس و آدرس</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="https://wa.me/14168589385" target="_blank" class="hidden sm:flex bg-brand-600 hover:bg-brand-700 text-white px-5 py-2.5 rounded-full font-medium text-sm transition shadow-lg shadow-brand-600/20 items-center gap-2">
+                    <i class="fab fa-whatsapp text-lg"></i>
+                    <span>مشاوره و رزرو</span>
+                </a>
+
+                <!-- Mobile menu button -->
+                <button id="mobileMenuBtn" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg border border-slate-200 text-slate-700">
+                    <i id="mobileMenuIcon" class="fas fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu panel -->
+        <div id="mobileMenu" class="md:hidden hidden border-t border-slate-100 bg-white">
+            <nav class="flex flex-col px-4 py-3 gap-1 font-medium text-slate-700 text-sm">
+                <a href="#about" class="py-3 border-b border-slate-50">درباره ما</a>
+                <a href="#services" class="py-3 border-b border-slate-50">خدمات تخصصی</a>
+                <a href="#tech" class="py-3 border-b border-slate-50">تکنولوژی لیزر</a>
+                <a href="#contact" class="py-3 border-b border-slate-50">تماس و آدرس</a>
+                <a href="https://wa.me/14168589385" target="_blank" class="mt-2 bg-brand-600 text-white text-center py-3 rounded-xl font-bold flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-lg"></i>
+                    <span>مشاوره و رزرو در واتس‌اپ</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="about" class="relative bg-gradient-to-b from-brand-50/50 to-transparent py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-right">
+                <span class="inline-block bg-brand-100 text-brand-800 text-xs font-bold px-3 py-1 rounded-full">توسط پزشک و پرستاران مجرب</span>
+                <h1 class="text-3xl lg:text-5xl font-black text-slate-900 leading-tight">
+                    مرکز تخصصی پوست، مو و لیزر <span class="text-brand-600">Anaskin</span>
+                </h1>
+                <p class="text-slate-600 text-base lg:text-lg leading-relaxed">
+                    با مناسب‌ترین قیمت و بهره‌مندی از پیشرفته‌ترین تکنولوژی Alex & Nd:YAG. مناسب برای تمامی طیف‌های پوستی، بدون درد و مجهز به سیستم خنک‌کننده مجزا.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-2">
+                    <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-slate-100 shadow-sm">
+                        <i class="fas fa-microscope text-brand-600 text-xl"></i>
+                        <span class="text-xs font-bold text-slate-700">آنالیز رایگان پوست و مو</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-white p-3 rounded-xl border border-slate-100 shadow-sm">
+                        <i class="fas fa-snowflake text-brand-600 text-xl"></i>
+                        <span class="text-xs font-bold text-slate-700">سیستم خنک‌کننده مدرن</span>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="tel:6477167007" class="bg-slate-900 hover:bg-slate-800 text-white px-6 py-3.5 rounded-xl font-bold text-sm transition flex items-center gap-2">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>تماس: (647) 716-7007</span>
+                    </a>
+                    <a href="https://wa.me/14168589385" target="_blank" class="bg-brand-600 hover:bg-brand-700 text-white px-6 py-3.5 rounded-xl font-bold text-sm transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        <span>واتس‌اپ: (416) 858-9385</span>
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="w-full h-[380px] bg-slate-200 rounded-3xl overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="فضای داخلی کلینیک تخصصی پوست و لیزر Anaskin در ریچموندهیل" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-black text-slate-900 mb-4">خدمات تخصصی کلینیک</h2>
+                <p class="text-slate-600 text-sm">ارائه کامل‌ترین خدمات زیبایی و مراقبت پوستی</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl hover:border-brand-500 transition">
+                    <i class="fas fa-bolt text-brand-600 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-lg mb-1">لیزر موهای زائد</h3>
+                    <p class="text-xs text-slate-500">تکنولوژی Alex & Nd:YAG بدون درد</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl hover:border-brand-500 transition">
+                    <i class="fas fa-spa text-brand-600 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-lg mb-1">فشیال و پاکسازی</h3>
+                    <p class="text-xs text-slate-500">آبرسانی و جوانسازی عمیق پوست</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl hover:border-brand-500 transition">
+                    <i class="fas fa-syringe text-brand-600 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-lg mb-1">مزوتراپی و PRP</h3>
+                    <p class="text-xs text-slate-500">تقویت ریشه مو و جوانسازی صورت</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-100 p-6 rounded-2xl hover:border-brand-500 transition">
+                    <i class="fas fa-gem text-brand-600 text-2xl mb-3"></i>
+                    <h3 class="font-bold text-lg mb-1">هایفو و میکرونیدلینگ</h3>
+                    <p class="text-xs text-slate-500">لیفت صورت و کلاژن‌سازی پوستی</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Laser Technology Section -->
+    <section id="tech" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1 text-right space-y-5">
+                <h2 class="text-3xl font-black text-slate-900">تکنولوژی لیزر Alex & Nd:YAG</h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    دستگاه‌های لیزر مورد استفاده در کلینیک Anaskin با ترکیب دو طول موج Alexandrite و Nd:YAG طراحی شده‌اند تا امکان درمان مؤثر روی طیف گسترده‌ای از رنگ‌های پوست را فراهم کنند.
+                </p>
+                <ul class="space-y-3 text-sm text-slate-700">
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-brand-600 mt-1"></i>
+                        <span>سیستم خنک‌کننده مجزا برای کاهش احساس درد در حین جلسه</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-brand-600 mt-1"></i>
+                        <span>مناسب برای طیف گسترده‌ای از انواع پوست</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-brand-600 mt-1"></i>
+                        <span>انجام جلسات زیر نظر پزشک و پرستاران مجرب</span>
+                    </li>
+                </ul>
+                <p class="text-xs text-slate-400">[CLIENT INPUT REQUIRED: نام دقیق مدل دستگاه، تعداد جلسات پیشنهادی و گواهی‌های ایمنی جهت درج در این بخش]</p>
+            </div>
+            <div class="order-1 md:order-2">
+                <div class="w-full h-[320px] bg-slate-200 rounded-3xl overflow-hidden shadow-xl flex items-center justify-center">
+                    <i class="fas fa-microchip text-6xl text-slate-400"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-black text-slate-900 mb-6">آدرس و راه ارتباطی</h2>
+                <div class="space-y-4 text-slate-600 text-sm">
+                    <p><i class="fas fa-map-marker-alt text-brand-600 ml-2"></i> <strong>آدرس:</strong> 10154 Yonge Street, Richmond Hill</p>
+                    <p><i class="fas fa-phone text-brand-600 ml-2"></i> <strong>تلفن تماس:</strong> 647-716-7007</p>
+                    <p><i class="fab fa-whatsapp text-brand-600 ml-2"></i> <strong>واتس‌اپ:</strong> (416) 858-9385</p>
+                    <p><i class="fab fa-instagram text-brand-600 ml-2"></i> <strong>اینستاگرام:</strong> <a href="https://www.instagram.com/anaskin.clinic" target="_blank" class="hover:text-brand-600">@anaskin.clinic</a></p>
+                </div>
+            </div>
+            <div class="bg-slate-50 p-8 rounded-2xl shadow-sm border border-slate-100">
+                <h3 class="font-bold text-xl mb-4">فرم مشاوره سریع</h3>
+                <form id="contactForm" class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-xs font-bold text-slate-600 mb-1.5">نام و نام خانوادگی</label>
+                        <input type="text" id="name" name="name" placeholder="مثلاً: سارا محمدی" class="w-full p-3 bg-white border border-slate-200 rounded-xl text-sm" required>
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-xs font-bold text-slate-600 mb-1.5">شماره تماس</label>
+                        <input type="tel" id="phone" name="phone" placeholder="مثلاً: 0912xxxxxxx" class="w-full p-3 bg-white border border-slate-200 rounded-xl text-sm" required>
+                    </div>
+                    <button type="submit" class="w-full bg-brand-600 text-white font-bold py-3 rounded-xl hover:bg-brand-700 transition">ارسال به واتس‌اپ</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Script File Link -->
+    <script src="script.js"></script>
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('mobileMenuBtn');
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('mobileMenuIcon');
+
+            if (btn && menu) {
+                btn.addEventListener('click', () => {
+                    const isOpen = !menu.classList.contains('hidden');
+                    menu.classList.toggle('hidden');
+                    btn.setAttribute('aria-expanded', String(!isOpen));
+                    icon.classList.toggle('fa-bars');
+                    icon.classList.toggle('fa-times');
+                });
+
+                // Close menu after tapping a link
+                menu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        menu.classList.add('hidden');
+                        btn.setAttribute('aria-expanded', 'false');
+                        icon.classList.add('fa-bars');
+                        icon.classList.remove('fa-times');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
